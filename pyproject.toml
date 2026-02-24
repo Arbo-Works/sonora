@@ -7,8 +7,8 @@ license = "Apache-2.0"
 homepage = "https://github.com/public/sonora"
 
 [tool.poetry.dependencies]
-python = "^3.10"
-grpcio = "^1.76.0"
+python = "^3.11"
+grpcio = "1.65.5"
 urllib3 = "^2.6.3"
 aiohttp = "^3.13.3"
 async-timeout = ">=3.0.1,<5"
@@ -16,7 +16,7 @@ multidict = "^6.7.0"
 frozenlist = "^1.8.0"
 
 [tool.poetry.group.dev.dependencies]
-grpcio-tools = "^1.76.0"
+grpcio-tools = "1.65.5"
 pytest = "^9.0.2"
 pytest-mockservers = "^0.6.0"
 pytest-asyncio = "^0.15.1"
@@ -24,13 +24,13 @@ pytest-benchmark = "^3.4.1"
 hypothesis = "^6.150.2"
 bjoern = "^3.2.2"
 uvicorn = "^0.40.0"
-aiohttp = {extras = ["speedups"], version = "^3.13.3"}
+aiohttp = { extras = ["speedups"], version = "^3.13.3" }
 tox = "^3.23.0"
 daphne = "^4.2.1"
 mypy = "1.19"
 types-protobuf = "^3.17.4"
 grpc-stubs = "^1.24.7"
-black = {version = "^21.12b0", allow-prereleases = true}
+black = { version = "^21.12b0", allow-prereleases = true }
 
 [build-system]
 requires = ["poetry-core>=1.7.0"]
@@ -38,14 +38,8 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.mypy]
 exclude = ".*_pb2.py$|echotest.py$"
-python_version = "3.10"
+python_version = "3.11"
 
 [[tool.mypy.overrides]]
-module = [
-    "grpc.*",
-    "urllib3.*",
-    "uvicorn.*",
-    "daphne.*",
-    "bjoern.*",
-]
+module = ["grpc.*", "urllib3.*", "uvicorn.*", "daphne.*", "bjoern.*"]
 ignore_missing_imports = true
