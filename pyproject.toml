@@ -30,7 +30,7 @@ daphne = "^4.2.1"
 mypy = "1.19"
 types-protobuf = "^3.17.4"
 grpc-stubs = "^1.24.7"
-black = { version = "^21.12b0", allow-prereleases = true }
+black = { version = ">=21.12,<25.0", allow-prereleases = true }
 
 [build-system]
 requires = ["poetry-core>=1.7.0"]
